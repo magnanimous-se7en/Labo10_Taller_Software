@@ -1,0 +1,38 @@
+# ─── Entorno ───
+.env
+.env.local
+.env.production
+
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.env/
+.venv/
+
+# ─── Entorno virtual backend ───
+backend/env/
+
+# ─── Base de datos local ───
+backend/database.db
+
+# ─── Flutter / Dart ───
+frontend/.dart_tool/
+frontend/.packages
+frontend/build/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+
+# ─── IDE ───
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# ─── Sistema ───
+.DS_Store
+Thumbs.db
